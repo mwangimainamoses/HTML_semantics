@@ -1,0 +1,339 @@
+_<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic SEO -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="HTML5 page demonstrating lists, tables, media, and an accessible form with native validation." />
+  <meta name="author" content="Your Name" />
+  <title>Enhanced HTML5: Lists, Tables, Media & Forms</title>
+</head>
+<body>
+  <header>
+    <h1>Community Workshop Registration</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <!-- OVERVIEW: Lists (ul, ol, dl) -->
+    <section id="overview" aria-labelledby="overview-heading">
+      <h2 id="overview-heading">Overview</h2>
+
+      <article aria-labelledby="learn-heading">
+        <h3 id="learn-heading">What You’ll Learn</h3>
+        <ul>
+          <li>Semantic HTML5 tags</li>
+          <li>Effective tables and lists</li>
+          <li>Embedding images, audio, and video</li>
+          <li>Accessible, validated HTML5 forms</li>
+        </ul>
+      </article>
+
+      <article aria-labelledby="reqs-heading">
+        <h3 id="reqs-heading">Requirements</h3>
+        <ol>
+          <li>A modern web browser</li>
+          <li>Basic computer skills</li>
+        </ol>
+      </article>
+
+      <article aria-labelledby="glossary-heading">
+        <h3 id="glossary-heading">Glossary</h3>
+        <dl>
+          <dt>Semantic HTML</dt>
+          <dd>Using elements that convey meaning (e.g., <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>).</dd>
+          <dt>Native Validation</dt>
+          <dd>Browser-provided validation via attributes like <code>required</code>, <code>pattern</code>, and <code>type</code>.</dd>
+        </dl>
+      </article>
+    </section>
+
+    <!-- SCHEDULE: Accessible Table -->
+    <section id="schedule" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">Workshop Schedule</h2>
+
+      <table>
+        <caption>Day 1 Agenda</caption>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Session</th>
+            <th scope="col">Facilitator</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">09:00</th>
+            <td>Welcome &amp; Introductions</td>
+            <td>Host Team</td>
+          </tr>
+          <tr>
+            <th scope="row">09:30</th>
+            <td>HTML5 Semantics</td>
+            <td>Jane Doe</td>
+          </tr>
+          <tr>
+            <th scope="row">10:30</th>
+            <td>Lists &amp; Tables</td>
+            <td>John Smith</td>
+          </tr>
+          <tr>
+            <th scope="row">11:30</th>
+            <td>Media Elements</td>
+            <td>Mary Lee</td>
+          </tr>
+          <tr>
+            <th scope="row">12:30</th>
+            <td>Forms &amp; Validation</td>
+            <td>Chris Kim</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">All times in EAT (UTC+3).</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- MEDIA: Image, Audio, Video (semantic figure/figcaption) -->
+    <section id="media" aria-labelledby="media-heading">
+      <h2 id="media-heading">Media</h2>
+
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?q=80&w=1200&auto=format&fit=crop"
+          alt="Learners collaborating during a web development workshop"
+          width="800"
+          height="533"
+        />
+        <figcaption>Previous cohort at the HTML5 workshop.</figcaption>
+      </figure>
+
+      <figure>
+        <audio controls aria-label="Course introduction audio">
+          <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg" />
+          <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+        <figcaption>Listen to a short introduction about the course.</figcaption>
+      </figure>
+
+      <figure>
+        <video controls width="640" poster="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+          <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg" />
+          Your browser does not support the video element.
+        </video>
+        <figcaption>Quick overview of what we’ll build.</figcaption>
+      </figure>
+    </section>
+
+    <!-- FORM: Accessible, semantic, and fully validated with HTML5 -->
+    <section id="register" aria-labelledby="register-heading">
+      <h2 id="register-heading">Register Now</h2>
+      <p id="form-help">Fields marked with * are required.</p>
+
+      <!-- No JavaScript validation; rely on native HTML5 validation -->
+      <form action="#" method="post" aria-describedby="form-help">
+        <!-- Personal Details -->
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <label for="full-name">Full name *</label>
+          <input
+            id="full-name"
+            name="full-name"
+            type="text"
+            placeholder="Moses Mwangi"
+            autocomplete="name"
+            minlength="2"
+            required
+          />
+
+          <label for="email">Email *</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          />
+
+          <label for="phone">Phone *</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            placeholder="+254712345678"
+            autocomplete="tel"
+            pattern="^\+?[0-9]{10,15}$"
+            required
+          />
+
+          <label for="country">Country</label>
+          <input
+            id="country"
+            name="country"
+            list="countries"
+            placeholder="Kenya"
+            autocomplete="country-name"
+          />
+          <datalist id="countries">
+            <option value="Kenya"></option>
+            <option value="Uganda"></option>
+            <option value="Tanzania"></option>
+            <option value="Rwanda"></option>
+            <option value="Ethiopia"></option>
+          </datalist>
+        </fieldset>
+
+        <!-- Preferences -->
+        <fieldset>
+          <legend>Workshop Preferences</legend>
+
+          <label for="track">Track *</label>
+          <select id="track" name="track" required>
+            <option value="" disabled selected>Select a track</option>
+            <option value="beginner">Beginner HTML5</option>
+            <option value="accessibility">Accessibility</option>
+            <option value="forms">Forms &amp; Validation</option>
+          </select>
+
+          <label for="experience">Experience (0–10)</label>
+          <input
+            id="experience"
+            name="experience"
+            type="range"
+            min="0"
+            max="10"
+            step="1"
+            value="3"
+          />
+
+          <fieldset>
+            <legend>Attendance Type *</legend>
+            <label>
+              <input type="radio" name="attendance" value="in-person" required />
+              In-person
+            </label>
+            <label>
+              <input type="radio" name="attendance" value="online" />
+              Online
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Topics of Interest</legend>
+            <label><input type="checkbox" name="topics" value="semantics" /> Semantics</label>
+            <label><input type="checkbox" name="topics" value="media" /> Media</label>
+            <label><input type="checkbox" name="topics" value="forms" /> Forms</label>
+          </fieldset>
+        </fieldset>
+
+        <!-- Logistics -->
+        <fieldset>
+          <legend>Logistics</legend>
+
+          <label for="date">Preferred date *</label>
+          <input id="date" name="date" type="date" required />
+
+          <label for="time">Preferred time</label>
+          <input id="time" name="time" type="time" />
+
+          <label for="website">Portfolio URL</label>
+          <input
+            id="website"
+            name="website"
+            type="url"
+            placeholder="https://example.com"
+            autocomplete="url"
+          />
+
+          <label for="tickets">Tickets *</label>
+          <input
+            id="tickets"
+            name="tickets"
+            type="number"
+            min="1"
+            max="5"
+            step="1"
+            placeholder="1"
+            required
+          />
+
+          <label for="color">Badge color</label>
+          <input id="color" name="color" type="color" value="#0057b7" />
+
+          <label for="resume">Upload résumé (PDF or image)</label>
+          <input id="resume" name="resume" type="file" accept=".pdf,image/*" />
+
+          <label for="reg-id">Registration ID</label>
+          <input id="reg-id" name="reg-id" type="text" value="REG-2025-001" readonly />
+        </fieldset>
+
+        <!-- Billing -->
+        <fieldset>
+          <legend>Billing</legend>
+
+          <label for="card">Card number *</label>
+          <input
+            id="card"
+            name="card"
+            type="text"
+            inputmode="numeric"
+            autocomplete="cc-number"
+            placeholder="1234 5678 9012 3456"
+            pattern="^[0-9 ]{12,19}$"
+            required
+          />
+
+          <label for="expiry">Expiry (Month) *</label>
+          <input id="expiry" name="expiry" type="month" required />
+
+          <label for="cvv">CVV *</label>
+          <input
+            id="cvv"
+            name="cvv"
+            type="password"
+            inputmode="numeric"
+            pattern="^\d{3,4}$"
+            placeholder="123"
+            aria-describedby="cvv-help"
+            required
+          />
+          <small id="cvv-help">3–4 digits on your card.</small>
+        </fieldset>
+
+        <label>
+          <input type="checkbox" name="terms" required />
+          I agree to the <a href="#overview">terms and conditions</a>. *
+        </label>
+
+        <p>
+          <button type="submit">Submit Registration</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      © 2025 Community Workshop •
+      <a href="mailto:info@example.com">info@example.com</a>
+    </p>
+    <address>
+      123 Web Street, Nairobi, Kenya
+    </address>
+  </footer>
+</body>
+</html>
